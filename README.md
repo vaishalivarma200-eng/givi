@@ -1,4 +1,4 @@
-# veyra
+# Givi
 
 A new Flutter project.
 
